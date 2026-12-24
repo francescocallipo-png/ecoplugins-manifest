@@ -74,8 +74,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.10",
+      "latest": "1.6.11",
       "versions": [
+        {
+          "version": "1.6.11",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.11.zip",
+          "sha256": "e83bb5dea31b83a77e0e57e7688610804665b057308b66dfd969e1bbbe95838d",
+          "notes": "Rimossa la vecchia schermata admin «Sezioni: Hero · Footer · Orari · Ticker» e gli shortcode dedicati; sostituiti da 4 blocchi Gutenberg nativi editabili (Hero, Footer, Orari Feriali/Festivi, Ticker Avvisi) con padding responsive (<= 767px), override colori con Reset, esclusione automatica /foyer/* e supporto B/N essenziale / B/N totale."
+        },
         {
           "version": "1.6.10",
           "released": "2026-12-24",
