@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.22",
+      "latest": "1.6.23",
       "versions": [
+        {
+          "version": "1.6.23",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.23.zip",
+          "sha256": "e9aad1f684500187771f3e42425680ebdb6bb1f89a98ea75b0f681a8eaf080ba",
+          "notes": "Integrazione Header su Hero e Carosello Hero: modalità Header del sito sovrapposto (mantiene menu/link salvati), slot InnerBlocks dentro la Hero e barra automatica integrata. Controlli di contrasto (tema testo Chiaro/Scuro/Personalizzato × protezione sfondo Nessuno/Scrim gradiente/Vetro blur/Barra piena), dropdown/popover non tagliati (overflow: visible), FocalPointPicker e ResizableBox in editor. Piena compatibilità con Alto Contrasto, B/N totale, B/N essenziale e Relax Mode."
+        },
         {
           "version": "1.6.22",
           "released": "2026-12-24",
