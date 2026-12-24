@@ -43,8 +43,16 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.1",
+      "latest": "1.6.2",
       "versions": [
+        {
+          "version": "1.6.2",
+          "date": "2026-12-24",
+          "notes": "Micro-fix colori hover sottomenu legati solo a classe/path sala (fix dominio ilnuovoastoriagaribaldicinema.it: Il Nuovo sempre rosso #C62828); isolamento dropdown PROGRAMMAZIONE/BIGLIETTERIA; rimosso badge «Anteprima: Logo OFF» dal canvas FSE.",
+          "drive_url": "https://drive.google.com/file/d/1X9Ha9qTEv5L1jHr2ok8rWE71bFLta8rc/view",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.2.zip",
+          "sha256": "05cd2bdeb487761def7800d003039b5bff8e98bc668b0ec1e1a6460188824f17"
+        },
         {
           "version": "1.6.1",
           "date": "2026-12-24",
