@@ -51,8 +51,16 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.4",
+      "latest": "1.6.5",
       "versions": [
+        {
+          "version": "1.6.5",
+          "date": "2026-12-24",
+          "notes": "Logo Switch potenziato: doppia modalità (Testo + Sottolineatura colorata default / Immagine SVG-PNG-WebP con slider max-height e nota formato) + repeater dinamico Sale & Arene Estive (ON/OFF, riordino, target/rel, ColorPicker).",
+          "drive_url": "https://drive.google.com/file/d/1IdWtlU5iArzv6jBl6wuA7SHspuKAEKKS/view",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.5.zip",
+          "sha256": "8099a33a17b5b527daf83287f89f07b89949f8d179e7d7ee818bb027fdcaccc7"
+        },
         {
           "version": "1.6.4",
           "date": "2026-12-24",
