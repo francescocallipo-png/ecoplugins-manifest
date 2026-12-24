@@ -2,8 +2,16 @@
   "schema": 1,
   "plugins": {
     "ecofoyer": {
-      "latest": "1.8.0",
+      "latest": "1.8.1",
       "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2026-12-24",
+          "notes": "Navigazione admin allineata a EcoShowtime su sottomenu laterale WordPress (niente più barra tab su 2 righe); riquadro «Diagnostica & Export Debug (.txt)» in Guida & Funzioni.",
+          "drive_url": "https://drive.google.com/file/d/1CDfmPL0O6Qnwwv9UsfSVAfooKc2DVbXm/view",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecofoyer-1.8.1.zip",
+          "sha256": "946c1c2f2cd1e6ebcd859356090a266119b49566d31ab10ecab3bf62d94c5609"
+        },
         {
           "version": "1.8.0",
           "date": "2026-12-24",
@@ -43,8 +51,16 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.2",
+      "latest": "1.6.3",
       "versions": [
+        {
+          "version": "1.6.3",
+          "date": "2026-12-24",
+          "notes": "Menu laterale WP allineato a EcoFoyer (voci dedicate «Aggiornamenti & Versioni» e «Guida & Funzioni»); riquadro «Diagnostica & Export Debug (.txt)» in Guida & Funzioni con redazione credenziali.",
+          "drive_url": "https://drive.google.com/file/d/1CbHImK1ciZnQgm1tWxL6YxZY3D7DmVSt/view",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.3.zip",
+          "sha256": "42c3ad6c4dc42dcf51b0a07f36a7f88c663a144348a600c391653d4559207acf"
+        },
         {
           "version": "1.6.2",
           "date": "2026-12-24",
