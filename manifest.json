@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.24",
+      "latest": "1.6.25",
       "versions": [
+        {
+          "version": "1.6.25",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.25.zip",
+          "sha256": "7913dce73f0eb5e22914617cd5fad6b4c78bbbdb6747672fe65fb55ef6cf3a65",
+          "notes": "Aggiunto il checkbox «Mostra anche orari già passati (N)» anche nella sezione «PROGRAMMAZIONE DELLA SETTIMANA» sulle pagine singole delle sale (Il Nuovo, Astoria, Garibaldi): nasconde di default orari passati e giorni interamente trascorsi, scompare quando N = 0, calcola nel fuso orario di WordPress (live anche con cache HTML) e mantiene l'allineamento delle colonne [Thumbnail 2:3] | [Data] | [Titolo + orari] su desktop e mobile <= 767px."
+        },
         {
           "version": "1.6.24",
           "released": "2026-12-24",
