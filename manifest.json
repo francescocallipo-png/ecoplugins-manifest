@@ -2,8 +2,16 @@
   "schema": 1,
   "plugins": {
     "ecofoyer": {
-      "latest": "1.7.2",
+      "latest": "1.8.0",
       "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-24",
+          "notes": "Wizard «Di cosa hai bisogno?» (7 percorsi + banner primo avvio); Sezione Hero 16:9/9:16; Sezione Footer informativa; Sezione mista Orari Chiaro/Scuro (?compat=1); «Cosa cambia con questo aggiornamento».",
+          "drive_url": "https://drive.google.com/file/d/1CHzYm6WPZGoptOt7fRLQsMG2ivz91yBm/view",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecofoyer-1.8.0.zip",
+          "sha256": "01bff9c7d918a16aa45a924cc876e4a0f7dcab115b9600b11c1a693630ea6509"
+        },
         {
           "version": "1.7.2",
           "date": "2026-12-23",
@@ -35,8 +43,16 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.5.11",
+      "latest": "1.6.0",
       "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-24",
+          "notes": "Wizard «Di cosa hai bisogno?» (7 percorsi + banner primo avvio); Sezioni Hero, Footer e Orari Chiaro/Scuro con anteprima responsive; Ticker opzionale ON/OFF (default OFF); «Cosa cambia con questo aggiornamento».",
+          "drive_url": "https://drive.google.com/file/d/1NYe6JHIaS0rSJ5jKTpeW9l46pEqQu9KT/view",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.0.zip",
+          "sha256": "43d664fa8360a59c43df9dd031f8d3ee8ad9cee7435506366df3799bee9acc08"
+        },
         {
           "version": "1.5.11",
           "date": "2026-12-23",
