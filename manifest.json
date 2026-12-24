@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.12",
+      "latest": "1.6.13",
       "versions": [
+        {
+          "version": "1.6.13",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.13.zip",
+          "sha256": "c82b360fc46a37ae34c9bdcf205690a6a07a14de6294487280b65ef764f561a1",
+          "notes": "Nuova opzione «Date visibili inizialmente» (default 3, scelte 3/4/5/6/Tutte) nel blocco Palinsesto con pulsante compatto «Mostra di più (N)» / «Mostra meno» nel colore della sala (espansione ES5 lato client, compatibile B/N essenziale/totale e mobile <= 767px)."
+        },
         {
           "version": "1.6.12",
           "released": "2026-12-24",
