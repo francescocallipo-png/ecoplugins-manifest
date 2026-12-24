@@ -74,8 +74,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.11",
+      "latest": "1.6.12",
       "versions": [
+        {
+          "version": "1.6.12",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.12.zip",
+          "sha256": "f95048b20635c8dc0427968f7a9a4339a44bdd6298606892f1c4e469fed05009",
+          "notes": "Aggiunto il blocco «EcoShowtime - Carosello Hero» (ecoshowtime/hero-carousel con InnerBlocks di slide Hero, autoplay, frecce e indicatori) e completata la verifica finale su tutti i 14 blocchi Gutenberg, B/N essenziale/totale, thumbnail 1:1 e persistenza Menu & Dropdown."
+        },
         {
           "version": "1.6.11",
           "released": "2026-12-24",
