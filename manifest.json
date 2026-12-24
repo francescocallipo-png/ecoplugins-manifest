@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.28",
+      "latest": "1.6.29",
       "versions": [
+        {
+          "version": "1.6.29",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.29.zip",
+          "sha256": "88102690a230e231d5b64832d4ad7d5859d8c93a78d7f1621281edc409d75006",
+          "notes": "Micro-fix CSS Header mobile (<= 767px e <= 420px): eliminato il ritaglio a sinistra di «IL NUOVO» forzando flex-wrap: wrap, max-width: 100%, box-sizing: border-box e justify-content: center sulla riga Header e riducendo font-size/padding di Logo Switch e pulsanti Aiuto visivo / Relax Mode sotto <= 420px."
+        },
         {
           "version": "1.6.28",
           "released": "2026-12-24",
