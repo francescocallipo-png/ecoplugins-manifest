@@ -74,8 +74,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.8",
+      "latest": "1.6.9",
       "versions": [
+        {
+          "version": "1.6.9",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.9.zip",
+          "sha256": "02140778afb713932e87694b73c43a6ba13130458b0a9866d92c6b434ff32b61",
+          "notes": "Orario corrente 24h nel badge «Oggi: Giorno Data · HH:MM» reso subito lato PHP nel fuso WordPress e aggiornato live ogni 30 secondi lato client in fuso Europe/Rome (ES5); pillola anti-a-capo anche su mobile <= 767px."
+        },
         {
           "version": "1.6.8",
           "released": "2026-12-24",
