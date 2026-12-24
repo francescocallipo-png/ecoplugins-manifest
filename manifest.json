@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.23",
+      "latest": "1.6.24",
       "versions": [
+        {
+          "version": "1.6.24",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.24.zip",
+          "sha256": "5e33eabb90826a9375f3d3f8b756f40bea9d27727f886c1dfb60065bb67e915f",
+          "notes": "Thumbnail nella sezione «PROGRAMMAZIONE DELLA SETTIMANA» (pagine singole sale, desktop e mobile) aggiornate a proporzioni da locandina verticale 2:3 (60×90px con object-fit: cover e default focal point centrato) invece del ritaglio quadrato 1:1. Layout mobile (<= 767px) ripulito con min-width: 0 / flex: 1, wrapping titoli e badge orari (zero overflow orizzontale su 375px e 320px). Cache-busting esplicito versione+filemtime su frontend.css."
+        },
         {
           "version": "1.6.23",
           "released": "2026-12-24",
