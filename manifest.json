@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.20",
+      "latest": "1.6.21",
       "versions": [
+        {
+          "version": "1.6.21",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.21.zip",
+          "sha256": "5485b0308b0abc0a596df7dc46cca1c0d43ecc618a47d105fffddc553c17ef6a",
+          "notes": "Fix altezza «min-height» / «height» con unità «%» su Hero e Carosello Hero: fallback proporzionale anti-collasso su contenitori senza altezza esplicita (es. 100% -> 480px desktop / 380px mobile), catena flex completa sui wrapper .ecoshowtime-hero-container / .es-blk-hero-carousel__track, supporto unità «dvh», nota informativa nell'Inspector e anteprima live nel Carosello Hero."
+        },
         {
           "version": "1.6.20",
           "released": "2026-12-24",
