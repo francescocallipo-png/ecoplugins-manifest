@@ -2,17 +2,43 @@
   "schema": 1,
   "plugins": {
     "ecofoyer": {
-      "latest": "1.7.0",
+      "latest": "1.7.1",
       "versions": [
-        {"version": "1.7.0", "date": "2026-12-23", "notes": "Aggiornamenti & Versioni, backup/downgrade, Guida & Funzioni, ?view=tv, anteprima responsive, menu di navigazione.", "drive_url": "https://drive.google.com/file/d/19QhLSNKXcunJxvyeGxCXIHFSIvKTLv31/view"},
-        {"version": "1.6.0", "date": "2026-12-22", "notes": "Slide libere, alta compatibilità Philips 65\".", "drive_url": "https://drive.google.com/file/d/1k_eWzWojvsC-X6d3-sHlnUYvoCpQ2ie5/view"}
+        {
+          "version": "1.7.1",
+          "date": "2026-12-23",
+          "notes": "Rimosso ?legacy=1 dall'admin; Anteprima pulita (come appare sul TV) con toggle compatibilità.",
+          "drive_url": "https://drive.google.com/file/d/1D7ZCC3gaaa5kJJXn2zqBeoAjWYQka7zq/view"
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-12-23",
+          "notes": "Aggiornamenti & Versioni, backup/downgrade, Guida & Funzioni, ?view=tv, anteprima responsive, menu di navigazione.",
+          "drive_url": "https://drive.google.com/file/d/19QhLSNKXcunJxvyeGxCXIHFSIvKTLv31/view"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-12-22",
+          "notes": "Slide libere, alta compatibilità Philips 65\".",
+          "drive_url": "https://drive.google.com/file/d/1k_eWzWojvsC-X6d3-sHlnUYvoCpQ2ie5/view"
+        }
       ]
     },
     "ecoshowtime": {
       "latest": "1.5.10",
       "versions": [
-        {"version": "1.5.10", "date": "2026-12-23", "notes": "Aggiornamenti & Versioni, backup/downgrade, Guida & Funzioni.", "drive_url": "https://drive.google.com/file/d/1FHTH-tM1ZU86MWGKRkbt6mptueAmuW8O/view"},
-        {"version": "1.5.9", "date": "2026-12-22", "notes": "Fix resize logo e animazioni menu.", "drive_url": "https://drive.google.com/file/d/1cqgDjRti-qAPIOGCN9tgAAcOFE5npyZu/view"}
+        {
+          "version": "1.5.10",
+          "date": "2026-12-23",
+          "notes": "Aggiornamenti & Versioni, backup/downgrade, Guida & Funzioni.",
+          "drive_url": "https://drive.google.com/file/d/1FHTH-tM1ZU86MWGKRkbt6mptueAmuW8O/view"
+        },
+        {
+          "version": "1.5.9",
+          "date": "2026-12-22",
+          "notes": "Fix resize logo e animazioni menu.",
+          "drive_url": "https://drive.google.com/file/d/1cqgDjRti-qAPIOGCN9tgAAcOFE5npyZu/view"
+        }
       ]
     }
   }
