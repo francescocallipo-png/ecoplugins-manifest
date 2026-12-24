@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.16",
+      "latest": "1.6.17",
       "versions": [
+        {
+          "version": "1.6.17",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.17.zip",
+          "sha256": "b09f827a7da18be4af28d742e0d1e935ed135004595dd78758da551660019149",
+          "notes": "Modalità «B/N totale» (.es-bw-total) di Aiuto visivo: applicato filter: grayscale(100%) !important su html.es-bw-total per garantire 100% scala di grigi ovunque (inclusi badge città, chip orari e pulsanti delle sale), mantenendo distinta «B/N essenziale» e il ripristino immediato."
+        },
         {
           "version": "1.6.16",
           "released": "2026-12-24",
