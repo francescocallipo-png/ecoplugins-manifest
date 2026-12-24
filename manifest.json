@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.14",
+      "latest": "1.6.15",
       "versions": [
+        {
+          "version": "1.6.15",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.15.zip",
+          "sha256": "0b5bcd2e2c91be6eea7fd13f583dd17583882cab6810c7e90840c42fcc00a01a",
+          "notes": "Fix «Apri in nuova scheda (_blank)» nel blocco Menu & Dropdown (voci principali e sottovoci): risolto il conflitto tra default schema target=\"_self\" e flag newTab=true, garantendo target=\"_blank\" rel=\"noopener noreferrer\" sul frontend."
+        },
         {
           "version": "1.6.14",
           "released": "2026-12-24",
