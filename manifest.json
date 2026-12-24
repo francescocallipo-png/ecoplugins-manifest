@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.21",
+      "latest": "1.6.22",
       "versions": [
+        {
+          "version": "1.6.22",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.22.zip",
+          "sha256": "a3a8ff208760126b72d73e72ef99290ffddebc8bf109e3b3dd3d2e57f3e30c97",
+          "notes": "Blocco «Aiuto visivo / Relax Mode» (ecoshowtime/a11y-toggle): nuovo selettore in Gutenberg per scegliere solo «Aiuto visivo», solo «Relax Mode» oppure entrambi nell'header, con etichette personalizzabili. Fix simboli legenda sale (★ Il Nuovo, ▲ Astoria, ■ Garibaldi, ◆ altre sale): corretto default _ecoshowtime_symbol in class-ecoshowtime-cpt.php, aggiunta migrazione una tantum e rimossi gli stili .eco-hf-dot / fallback «●»."
+        },
         {
           "version": "1.6.21",
           "released": "2026-12-24",
