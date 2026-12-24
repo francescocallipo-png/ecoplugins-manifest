@@ -2,8 +2,16 @@
   "schema": 1,
   "plugins": {
     "ecofoyer": {
-      "latest": "1.8.1",
+      "latest": "1.8.2",
       "versions": [
+        {
+          "version": "1.8.2",
+          "date": "2026-12-24",
+          "notes": "Fix config_hash MD5 in diagnostica (non più float microtime), endpoint REST /ping + fallback JSON su /heartbeat, avvisi espliciti WP_DEBUG_LOG=OFF e WP_MEMORY_LIMIT<128M.",
+          "drive_url": "https://drive.google.com/file/d/1dU2P070DevhLmMfc98n_GJxY5oF-Vouu/view",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecofoyer-1.8.2.zip",
+          "sha256": "498b0eec2da93a1b1433c1a991097cd75c849f654dc581a20fb2da087df82408"
+        },
         {
           "version": "1.8.1",
           "date": "2026-12-24",
@@ -51,8 +59,16 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.5",
+      "latest": "1.6.6",
       "versions": [
+        {
+          "version": "1.6.6",
+          "date": "2026-12-24",
+          "notes": "Diagnostica normalizzata (salas_count esclude «prossimamente» e sale inattive, allineato a EcoFoyer), avvisi WP_DEBUG_LOG=OFF e WP_MEMORY_LIMIT<128M, flush automatico cache WPFC dopo aggiornamento.",
+          "drive_url": "https://drive.google.com/file/d/1NbgMefVSlC3NA5XymVpuzsFVGEgAMwIu/view",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.6.zip",
+          "sha256": "c26523627d2b4a7779b8c90040fbc2b5b5528a6fc9856c6a9264712cdc21acad"
+        },
         {
           "version": "1.6.5",
           "date": "2026-12-24",
