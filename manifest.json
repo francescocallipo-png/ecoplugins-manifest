@@ -2,8 +2,15 @@
   "schema": 1,
   "plugins": {
     "ecofoyer": {
-      "latest": "1.8.4",
+      "latest": "1.8.5",
       "versions": [
+        {
+          "version": "1.8.5",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecofoyer-1.8.5.zip",
+          "sha256": "e65577b7dfe1b654fca9196da743b7902daa88cfc2e3277f3976e5d1548bdef6",
+          "notes": "Aggiunto il controllo discreto «Non mostrare più» nel banner post-aggiornamento: nasconde subito l'avviso per la versione corrente (user_meta + localStorage) e riappare solo alla release successiva."
+        },
         {
           "version": "1.8.4",
           "released": "2026-12-24",
