@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.26",
+      "latest": "1.6.27",
       "versions": [
+        {
+          "version": "1.6.27",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.27.zip",
+          "sha256": "6d5c7975ac454c960c3ba312bb23a10fcefa91ff28a18a68524665d9f42108cc",
+          "notes": "Compatibilità futura WordPress & performance LCP: Hero aggiornata a wp_get_attachment_image() con fetchpriority=\"high\" e loading=\"eager\" sulla prima Hero (e loading=\"lazy\" sulle slide successive), srcset/sizes nativi WP anche su Logo Switch, locandine film, card sale e thumbnail 2:3 della programmazione settimanale; rimossi tutti i warning Gutenberg in editor (28 isSmall -> size: 'small' e flag __next40pxDefaultSize / __nextHasNoMarginBottom su Text/Select/Range/ToggleControl); token CSS collegati ai preset theme.json (--wp--preset--*) con fallback sicuri e cache-busting allineato su block.js."
+        },
         {
           "version": "1.6.26",
           "released": "2026-12-24",
