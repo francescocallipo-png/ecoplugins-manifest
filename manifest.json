@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.25",
+      "latest": "1.6.26",
       "versions": [
+        {
+          "version": "1.6.26",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.26.zip",
+          "sha256": "8f760cbba0c4430c2e232af7dbdccf14ceb5d5542cfa127ca0a50b2964de6bb9",
+          "notes": "Supporto nativo InnerBlocks sempre attivo su «EcoShowtime - Hero» (trascina la Riga Header o altri blocchi dentro la Hero con z-index superiore a immagine/overlay e zero clipping), pannello «Header interno & Contrasto» (toggle Ottimizza per Header in alto, temi Eredita/Chiaro/Scuro/Personalizzato, Top Scrim e Barra vetro), Header Smart Sticky opzionale, Reveal allo scorrimento (IntersectionObserver, once: true, stagger 0/80/160ms sulle card sale) e pulsante discreto «Torna su» (↑) dopo 400px. Disattivazione automatica animazioni in Relax Mode / prefers-reduced-motion e contrasto garantito in Alto Contrasto e B/N totale."
+        },
         {
           "version": "1.6.25",
           "released": "2026-12-24",
