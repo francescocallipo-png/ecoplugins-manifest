@@ -43,8 +43,16 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.0",
+      "latest": "1.6.1",
       "versions": [
+        {
+          "version": "1.6.1",
+          "date": "2026-12-24",
+          "notes": "Fix gap verticale hover tendina Menu & Dropdown + accenti hover sale (Il Nuovo #C62828, Astoria #1565C0, Garibaldi #2E7D32); Logo Switch nitido (max-height 44px, max-width 260px, SVG/PNG >= 600px); header centrato, SVG minimal «Aiuto visivo» e svuotamento WP Fastest Cache al salvataggio.",
+          "drive_url": "https://drive.google.com/file/d/1qoap__N40S4cR4czv3ES3FsS60sZDfzq/view",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.1.zip",
+          "sha256": "8a105265a65602a71d156f70f350b1a2fdf316d18f10b4e2e1446f2111bac475"
+        },
         {
           "version": "1.6.0",
           "date": "2026-12-24",
