@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.27",
+      "latest": "1.6.28",
       "versions": [
+        {
+          "version": "1.6.28",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.28.zip",
+          "sha256": "4afa74d0c5f3ccc40c8abb820f72eb1a371e0f4f2ede691f88201c6ca1fec7de",
+          "notes": "Galleria immagini di sfondo in slideshow direttamente dentro «EcoShowtime - Hero» (con Header/InnerBlocks, titolo, sottotitolo e CTA fissi in primo piano): selezione multipla dalla Libreria Media con riordino e rimozione, piena retrocompatibilità con immagine singola, effetto Dissolvenza (Fade) o Scorrimento (Slide), intervallo 2s–15s, Autoplay, Pausa al passaggio del mouse, pallini indicatori discreti e frecce laterali opzionali. CSS + vanilla JS leggero con wp_get_attachment_image/srcset, fetchpriority=\"high\" sulla prima immagine, loading=\"lazy\" sulle successive e pausa automatica sulla prima immagine in Relax Mode (.es-relax-mode) o prefers-reduced-motion."
+        },
         {
           "version": "1.6.27",
           "released": "2026-12-24",
