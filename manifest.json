@@ -2,8 +2,16 @@
   "schema": 1,
   "plugins": {
     "ecofoyer": {
-      "latest": "1.8.2",
+      "latest": "1.8.3",
       "versions": [
+        {
+          "version": "1.8.3",
+          "date": "2026-12-24",
+          "notes": "Rifinitura banner «Cosa cambia con questo aggiornamento»: i pulsanti rapidi compaiono solo quando pertinenti alle modifiche della release corrente.",
+          "drive_url": "https://drive.google.com/file/d/1XEkJ9Lmxv_l7eP7ryFfLg0kHgLh8L-FV/view",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecofoyer-1.8.3.zip",
+          "sha256": "0f0777d85c3140651cc260ef00d3d3e0aa039340dc6d1f1c7f4c17ddc357a816"
+        },
         {
           "version": "1.8.2",
           "date": "2026-12-24",
