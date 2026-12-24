@@ -2,8 +2,15 @@
   "schema": 1,
   "plugins": {
     "ecofoyer": {
-      "latest": "1.8.3",
+      "latest": "1.8.4",
       "versions": [
+        {
+          "version": "1.8.4",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecofoyer-1.8.4.zip",
+          "sha256": "bf807ac518f719397da7ca6d3489cbf4ff302da7c187c5ab4958cfeb910db1b8",
+          "notes": "Svuotamento automatico della cache (WP Fastest Cache + last_cache_clear) eseguito una sola volta al cambio versione; nuovo pulsante «Applica e svuota cache» nel riquadro «Cosa cambia con questo aggiornamento» con conferma inline dell'orario."
+        },
         {
           "version": "1.8.3",
           "date": "2026-12-24",
@@ -67,8 +74,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.7",
+      "latest": "1.6.8",
       "versions": [
+        {
+          "version": "1.6.8",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.8.zip",
+          "sha256": "959e498225c701a982b043ea947e1048e1883d89ecdefbe7265dbe6018cca1ae",
+          "notes": "Svuotamento automatico della cache (WP Fastest Cache + last_cache_clear) eseguito una sola volta al cambio versione; nuovo pulsante «Applica e svuota cache» nel riquadro «Cosa cambia con questo aggiornamento» con conferma inline dell'orario."
+        },
         {
           "version": "1.6.7",
           "date": "2026-12-24",
