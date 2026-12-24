@@ -84,6 +84,13 @@
       "latest": "1.6.16",
       "versions": [
         {
+          "version": "1.6.16",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.16.zip",
+          "sha256": "30de6197e72e878adb8f4b6752f80474c8ee0c361d56bed196448374df976b94",
+          "notes": "Menu & Dropdown e Logo Switch: aggiunto bypass esplicito su a[target=\"_blank\"] in header-footer.js per impedire qualsiasi interferenza dei click listener con l'apertura in nuova scheda; allineato item_opens_in_new_tab() anche in render_site_logo() e resolve_site_menu_attributes() con target=\"_blank\" rel=\"noopener noreferrer\"."
+        },
+        {
           "version": "1.6.15",
           "released": "2026-12-24",
           "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.15.zip",
@@ -225,10 +232,7 @@
           "notes": "Fix resize logo e animazioni menu.",
           "drive_url": "https://drive.google.com/file/d/1cqgDjRti-qAPIOGCN9tgAAcOFE5npyZu/view"
         }
-      ],
-      "version": "1.6.16",
-      "sha256": "30de6197e72e878adb8f4b6752f80474c8ee0c361d56bed196448374df976b94",
-      "changelog": "<h4>1.6.16</h4><ul><li>Menu &amp; Dropdown e Logo Switch: bypass esplicito su <code>a[target=&quot;_blank&quot;]</code> in <code>header-footer.js</code> così nessun click listener interferisce con l'apertura in nuova scheda.</li><li>Allineato il controllo <code>item_opens_in_new_tab()</code> anche in <code>render_site_logo()</code> e <code>resolve_site_menu_attributes()</code> (sempre <code>target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;</code>).</li></ul>"
+      ]
     }
   }
 }
