@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.17",
+      "latest": "1.6.18",
       "versions": [
+        {
+          "version": "1.6.18",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.18.zip",
+          "sha256": "a35b1e8567d0fb718cf0e7eb86933bf063f204892f6283fa3c94064bee3e302e",
+          "notes": "Selettore delle 8 forme/simboli distintivi (★ ▲ ■ ◆ ● ⬢ ✚ ♥) nella configurazione «Sale & Arene Estive» e nella tassonomia Sale (persistito in _ecoshowtime_symbol senza sovrascrivere dati esistenti), mostrato nella legenda di «Aiuto visivo», nella legenda Footer, nelle intestazioni Sala e nei badge Orari (anche in B/N essenziale e B/N totale)."
+        },
         {
           "version": "1.6.17",
           "released": "2026-12-24",
