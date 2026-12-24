@@ -9,7 +9,7 @@
           "date": "2026-12-23",
           "notes": "Pulsante «Aggiorna ora» / «Installa» da manifest (download diretto, backup automatico, SHA-256).",
           "drive_url": "https://drive.google.com/file/d/1tbt_S1wdW5r9_W88AIUuM-3xu4DZxEyn/view",
-          "download_url": "https://github.com/francescocallipo-png/ecoplugins-manifest/releases/download/v2026.12.23/ecofoyer-1.7.2.zip",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecofoyer-1.7.2.zip",
           "sha256": "e594819266662ceb1735d061cb9430f760e9415f60a8b3b908ee9aa0d3c253b5"
         },
         {
@@ -17,7 +17,7 @@
           "date": "2026-12-23",
           "notes": "Rimosso ?legacy=1 dall'admin; Anteprima pulita (come appare sul TV) con toggle compatibilità.",
           "drive_url": "https://drive.google.com/file/d/1D7ZCC3gaaa5kJJXn2zqBeoAjWYQka7zq/view",
-          "download_url": "https://github.com/francescocallipo-png/ecoplugins-manifest/releases/download/v2026.12.23/ecofoyer-1.7.1.zip",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecofoyer-1.7.1.zip",
           "sha256": "e0a0dacd90f51c8edab98eec817b40f4902ea4f0aa7f0018b7279f8d22f48dca"
         },
         {
@@ -42,7 +42,7 @@
           "date": "2026-12-23",
           "notes": "Pulsante «Aggiorna ora» / «Installa» da manifest (download diretto, backup automatico, SHA-256).",
           "drive_url": "https://drive.google.com/file/d/1CfITmOIl3Tnc8nnt4UfAGPQcqzxr2sLh/view",
-          "download_url": "https://github.com/francescocallipo-png/ecoplugins-manifest/releases/download/v2026.12.23/ecoshowtime-1.5.11.zip",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.5.11.zip",
           "sha256": "88260e9e30948f314701c9ac99a586bb2f43fa534b56276c9a5f8e4d392c3c01"
         },
         {
@@ -50,7 +50,7 @@
           "date": "2026-12-23",
           "notes": "Aggiornamenti & Versioni, backup/downgrade, Guida & Funzioni.",
           "drive_url": "https://drive.google.com/file/d/1FHTH-tM1ZU86MWGKRkbt6mptueAmuW8O/view",
-          "download_url": "https://github.com/francescocallipo-png/ecoplugins-manifest/releases/download/v2026.12.23/ecoshowtime-1.5.10.zip",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.5.10.zip",
           "sha256": "f8e38b5108b63c08c8475a8fba00540de6af3626e553508eb2d0073e40404143"
         },
         {
