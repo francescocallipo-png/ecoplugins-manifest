@@ -51,8 +51,16 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.3",
+      "latest": "1.6.4",
       "versions": [
+        {
+          "version": "1.6.4",
+          "date": "2026-12-24",
+          "notes": "Nuovi default Menu & Dropdown (6 voci principali: HOME, PROGRAMMAZIONE, BIGLIETTERIA, SOCIAL NETWORK, CONTATTACI SU WHATSAPP, ACQUISTA ABBONAMENTI CTA) con sottomenu, target/rel validati, colori sala e priorità al menu WP selezionato.",
+          "drive_url": "https://drive.google.com/file/d/16ViwNCdXJV0M4opWCI1U-8Lh7MMZW4U8/view",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.4.zip",
+          "sha256": "02e5ee0b1db0a70694bebc6aeb4875e9b218e4acb37dcf19fecdc9d00c06f0d1"
+        },
         {
           "version": "1.6.3",
           "date": "2026-12-24",
