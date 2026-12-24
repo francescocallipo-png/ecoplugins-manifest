@@ -74,8 +74,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.9",
+      "latest": "1.6.10",
       "versions": [
+        {
+          "version": "1.6.10",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.10.zip",
+          "sha256": "54274c2e24f6ffb5cd90723e052c8f3733a1454bde91b1372bc0b4da6756229b",
+          "notes": "Persistenza anti-sovrascrittura del blocco Menu & Dropdown; thumbnail quadrata 1:1 (56x56 desktop / 44x44 mobile) a destra della data in «PROGRAMMAZIONE DELLA SETTIMANA»; «Aiuto visivo» con B/N essenziale (.es-bw-essential) e B/N totale (.es-bw-total) mutuamente esclusivi in localStorage."
+        },
         {
           "version": "1.6.9",
           "released": "2026-12-24",
