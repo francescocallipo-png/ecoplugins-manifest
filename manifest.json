@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.19",
+      "latest": "1.6.20",
       "versions": [
+        {
+          "version": "1.6.20",
+          "released": "2026-12-24",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.20.zip",
+          "sha256": "9428483b7c8b3dd9754bc5f6f3aa303c207d3aa9e62361fd642147b7e040b561",
+          "notes": "Nuovo «Relax Mode» (.es-relax-mode) affiancato al pulsante «Aiuto visivo» nell'header e nel pannello opzioni: toni caldi e riposanti, respiro tipografico, pausa animazioni/ticker non essenziali, persistenza in localStorage e convivenza pulita con B/N essenziale, B/N totale e legenda simboli sale."
+        },
         {
           "version": "1.6.19",
           "released": "2026-12-24",
