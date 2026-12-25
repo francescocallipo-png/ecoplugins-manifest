@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.30",
+      "latest": "1.6.31",
       "versions": [
+        {
+          "version": "1.6.31",
+          "released": "2026-12-25",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.31.zip",
+          "sha256": "5f682b4854a047354b147bb82fe91a140283f7b5e1d470183f06b58b6019055f",
+          "notes": "Header completamente responsive sui 3 breakpoint (Desktop >= 1025px riga unica centrata, Tablet 768px–1024px riga fluida compatta con clamp(), Mobile <= 767px wrap controllato a 2 righe senza tagli a sinistra). Icona hamburger animata che si trasforma in «X» (aria-expanded/aria-label dinamici) e apre un drawer mobile full-width 100% viewport sotto l'header con sfondo ad alto contrasto (@supports backdrop-filter + fallback opaco), sottomenu espandibili, CTA evidenziata full-width e accesso rapido ad «Aiuto visivo»."
+        },
         {
           "version": "1.6.30",
           "released": "2026-12-25",
