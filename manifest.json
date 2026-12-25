@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.31",
+      "latest": "1.6.32",
       "versions": [
+        {
+          "version": "1.6.32",
+          "released": "2026-12-25",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.32.zip",
+          "sha256": "3a0c72933aad01f06f2b5966ab6176f9fdff460a359c5fe3aa34f6547ef9d2a2",
+          "notes": "Header mobile (<= 767px) sempre su una singola linea fluida senza andare a capo né tagliare i bordi: flex-wrap: nowrap, justify-content: space-between, scala fluida clamp() per Logo Switch (IL NUOVO | ASTORIA | GARIBALDI con underline colorate), hamburger touch-safe (36px <= 400px / 40px > 400px) e pulsante «Aiuto visivo» (solo icona SVG occhio con aria-label sotto 360px o con «Testo grande +15%» sotto 420px). Drawer mobile full-width confermato senza tagli a destra."
+        },
         {
           "version": "1.6.31",
           "released": "2026-12-25",
