@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.29",
+      "latest": "1.6.30",
       "versions": [
+        {
+          "version": "1.6.30",
+          "released": "2026-12-25",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.30.zip",
+          "sha256": "e6d63c158effe1920c723efe9e2792f11754f0f52b0256487105578b5cdff911",
+          "notes": "Fix spazio bianco su mobile sotto la card Garibaldi (Scroll Reveal: IntersectionObserver con threshold 0 e rootMargin 0px 0px 100px 0px, sblocco immediato per sezioni >70% viewport e fallback obbligatorio a 400ms); separazione verticale automatica in basso a destra tra pulsante «Torna su» (↑) e pulsante lente (🔍) senza bordo tratteggiato di default (focus-visible solo da tastiera); cache-busting automatico su «Cerca aggiornamenti»."
+        },
         {
           "version": "1.6.29",
           "released": "2026-12-24",
