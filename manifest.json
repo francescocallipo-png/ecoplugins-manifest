@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.32",
+      "latest": "1.6.33",
       "versions": [
+        {
+          "version": "1.6.33",
+          "released": "2026-12-25",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.33.zip",
+          "sha256": "c48b1edfdd09ceacd971b10de0ec4df41f2e76acda3d3b13b07a667ba510da2e",
+          "notes": "Fix locandine film stirate/allungate in verticale su desktop (Sale e Prossimamente): bloccato il rapporto 2:3 su .ecoshowtime-poster-wrap (position: relative; aspect-ratio: 2 / 3; flex-shrink: 0) con immagine interna in position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top — completamente immune agli attributi width/height di WordPress. Stesso blocco applicato alle thumbnail 2:3 settimanali."
+        },
         {
           "version": "1.6.32",
           "released": "2026-12-25",
