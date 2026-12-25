@@ -2,8 +2,15 @@
   "schema": 1,
   "plugins": {
     "ecofoyer": {
-      "latest": "1.9.0",
+      "latest": "1.9.1",
       "versions": [
+        {
+          "version": "1.9.1",
+          "released": "2026-12-25",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecofoyer-1.9.1.zip",
+          "sha256": "ec99f1755c1058ed47e362c93c47d75809ae0ee102f1e379f7e9f38db8c598b3",
+          "notes": "Galleria Template Grafici «Crea Slide» potenziata con distinzione chiara tra layout AUTOMATICO (verde, 5 layout inclusi Orari Feriali/Festivi), IBRIDO (blu, 2 layout) e LIBERO (arancio, 3 layout inclusa Immagine/Video Classico), sottotitoli esplicativi, 4 filtri rapidi (Tutti | Automatici | Ibridi | Liberi), popolamento automatico da film/orari e protezione delle personalizzazioni manuali con pulsante «Ripristina dati automatici»."
+        },
         {
           "version": "1.9.0",
           "released": "2026-12-25",
