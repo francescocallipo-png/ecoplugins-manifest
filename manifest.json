@@ -81,8 +81,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.34",
+      "latest": "1.6.35",
       "versions": [
+        {
+          "version": "1.6.35",
+          "released": "2026-12-25",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.35.zip",
+          "sha256": "34db819c92f03657b0d182a73987623fd54b91600eaa862cfda303613c7c0ae5",
+          "notes": "Fix offset verticale del calendario/barra filtri sticky (.ecoshowtime-calendar-box): agganciato a top: 0 di default (z-index: 30, sotto drawer/popover e sopra card/titoli sala), offset admin-bar gestito per breakpoint (> 782px, 601-782px, 0 su mobile <= 600px), offset dinamico --es-smart-sticky-offset sincronizzato solo quando Smart Sticky Header è visibile (torna a 0px quando nascosto) e rimozione border-radius superiore su mobile <= 767px."
+        },
         {
           "version": "1.6.34",
           "released": "2026-12-25",
