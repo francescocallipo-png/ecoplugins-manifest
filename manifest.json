@@ -102,8 +102,16 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.36",
+      "latest": "1.6.37",
       "versions": [
+        {
+          "version": "1.6.37",
+          "released": "2026-12-30",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.37.zip",
+          "drive_url": "https://drive.google.com/file/d/15YDT1oCYxWXdOJKNPfpE4dw79pCDdqOq/view",
+          "sha256": "006a53162c212ce326cd17cac70930a8d0f331dff980cff1b803597b0d51b7cc",
+          "notes": "Link diretto a 18tickets in nuova scheda (target=\"_blank\" rel=\"noopener noreferrer\", zero iframe o mascheramenti URL) su tutti i pulsanti «COMPRA BIGLIETTI» (card, modale, pagine sala) e sugli orari cliccabili con ?ref_date=YYYY-MM-DD; matching titoli potenziato in eco_get_18tickets_film_url() (testo/title/alt locandina, pulizia sottotitoli in lingua originale e tolleranza refusi minimi) con fallback automatico garantito sulla home 18tickets della sala (zero errori 404)."
+        },
         {
           "version": "1.6.36",
           "released": "2026-12-30",
