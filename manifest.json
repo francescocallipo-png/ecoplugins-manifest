@@ -102,8 +102,16 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.37",
+      "latest": "1.6.38",
       "versions": [
+        {
+          "version": "1.6.38",
+          "released": "2026-12-30",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.38.zip",
+          "drive_url": "https://drive.google.com/file/d/19N_57ay56xmSPY3ZIJU0HNOOJvHdkKTM/view",
+          "sha256": "8cce93010f69ce545e70331d222831d43b27776a1b927b0b7e0e0373d1a57aa6",
+          "notes": "Miniatura locandina 2:3 del prossimo spettacolo sulle card delle sale (Il Nuovo, Astoria, Garibaldi) a sinistra di «PROSSIMO SPETTACOLO» (48×72px medium/thumbnail, loading=\"lazy\", decoding=\"async\", object-fit: cover / center top); fallback pulito senza contenitori vuoti se manca la locandina o non ci sono spettacoli, colonne flex protette da overflow (min-width: 0) e piena compatibilità con desktop/tablet/mobile <= 767px, Aiuto visivo, B/N essenziale, B/N totale, Testo grande +15% e Relax Mode."
+        },
         {
           "version": "1.6.37",
           "released": "2026-12-30",
