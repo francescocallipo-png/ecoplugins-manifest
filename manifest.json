@@ -102,8 +102,15 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.35",
+      "latest": "1.6.36",
       "versions": [
+        {
+          "version": "1.6.36",
+          "released": "2026-12-30",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.36.zip",
+          "sha256": "1b44d5d75a9175c122361455ef4c2625c21add931804c762ecc3bd145619b5ce",
+          "notes": "Deep-linking automatico verso 18tickets (Il Nuovo, Astoria, Garibaldi): i pulsanti «COMPRA BIGLIETTI» (card e modale) e gli orari attivi puntano direttamente alla scheda del singolo film con la data dello spettacolo selezionata (?ref_date=YYYY-MM-DD) senza inserimento manuale dei link e senza alcuna modifica grafica; cache transient WordPress (30 min; 5 min se vuota), fallback garantito sulla home 18tickets della sala corrispondente (zero errori 404) e pulsante admin «Aggiorna cache 18tickets»."
+        },
         {
           "version": "1.6.35",
           "released": "2026-12-25",
