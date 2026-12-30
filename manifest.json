@@ -2,8 +2,15 @@
   "schema": 1,
   "plugins": {
     "ecofoyer": {
-      "latest": "1.9.1",
+      "latest": "1.9.2",
       "versions": [
+        {
+          "version": "1.9.2",
+          "released": "2026-12-30",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecofoyer-1.9.2.zip",
+          "sha256": "2088b814eb707e7c922e4ba11cc5a988a4cdb6acdbabbe926b31f96618907118",
+          "notes": "Heartbeat ?compat=1 in ES5 puro via XMLHttpRequest GET (screen, compat=1, w, h, t, timeout 8000ms, try/catch silenzioso) con fallback automatico su pixel immagine 1x1; disattivati i reload periodici frequenti su ?compat=1 (consentito al massimo un singolo refresh notturno configurabile es. 04:00 previa verifica HTTP 200) e conferma protetta su «Forza ricarica»; in «Stato Live» badge COMPAT accanto a HD+, distinzione Offline con contatto recente vs Mai connesso e alert passivo > 30 min in orario di apertura."
+        },
         {
           "version": "1.9.1",
           "released": "2026-12-25",
