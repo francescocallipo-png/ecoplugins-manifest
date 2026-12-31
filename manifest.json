@@ -102,8 +102,16 @@
       ]
     },
     "ecoshowtime": {
-      "latest": "1.6.38",
+      "latest": "1.6.39",
       "versions": [
+        {
+          "version": "1.6.39",
+          "released": "2026-12-31",
+          "download_url": "https://raw.githubusercontent.com/francescocallipo-png/ecoplugins-manifest/main/packages/ecoshowtime-1.6.39.zip",
+          "drive_url": "https://drive.google.com/file/d/1-z-dyCXYDrXaKhBjgU2FDejs0zTHZv-i/view",
+          "sha256": "91a61ed0afff377865312601f0632ab082093ea9e4248795ce4bc6c18377c584",
+          "notes": "Hardening GDPR & Privacy by design: convertito l'iframe Google Maps della scheda settimanale sala in caricamento click-to-load (zero richieste esterne al caricamento pagina, con pulsante «Carica mappa interattiva» e link diretto «Apri in Google Maps →» in nuova scheda con rel=\"noopener noreferrer\"); confermata assenza totale di Google Fonts, CDN esterni, Analytics, Meta Pixel e cookie di profilazione (localStorage solo per preferenze tecniche Aiuto visivo / Relax Mode); aggiunto helper click-to-load privacy-enhanced (youtube-nocookie.com / Vimeo dnt=1) pronto per eventuali trailer."
+        },
         {
           "version": "1.6.38",
           "released": "2026-12-30",
